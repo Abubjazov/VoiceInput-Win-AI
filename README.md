@@ -1,4 +1,4 @@
-# <img src="voiceicon.ico" alt="VoiceInput Logo" height="36" style="vertical-align: -8px;"/> VoiceInput
+# VoiceInput
 
 **Simple voice input application for Windows with support for 52 languages**
 
